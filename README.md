@@ -56,14 +56,16 @@ Model 10 ve 20 epoch olacak şekilde değerlendirilmiştir.
 
 ## Model Karşılaştırma Sonuçları
 
-| Ölçüt | Baseline CNN | Improved CNN (20 Epoch) |
-|---|---:|---:|
-| Training Accuracy | %98,81 | %72,17 |
-| Maximum Validation Accuracy | %59,89 | %61,22 |
-| Test Accuracy | %58,57 | %48,66 |
-| Test Loss | 2,8684 | 1,9317 |
-| Macro F1-Score | %55,3 | %43,3 |
-| Weighted F1-Score | %58,4 | %45,2 |
+## Model Karşılaştırma Sonuçları
+
+| Ölçüt | Baseline CNN (10 Epoch) | Improved CNN (10 Epoch) | Improved CNN (20 Epoch) |
+|---|---:|---:|---:|
+| Training Accuracy | %98,81 | %64,85 | %72,17 |
+| Maximum Validation Accuracy | %59,89 | %54,19 | %61,22 |
+| Test Accuracy | %58,57 | %54,98 | %48,66 |
+| Test Loss | 2,8684 | 1,3362 | 1,9317 |
+| Macro F1-Score | %55,3 | %51,9 | %43,3 |
+| Weighted F1-Score | %58,4 | %53,5 | %45,2 |
 
 ## Genel Sonuç
 
